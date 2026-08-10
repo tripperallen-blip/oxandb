@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oxford & Bond — B2B Marketing & Creative Agency</title>
+  <meta name="description" content="Oxford & Bond is a B2B marketing and creative agency. We help ambitious brands dare to stand out. #GoDareDo" />
+  <meta property="og:title" content="Oxford & Bond" />
+  <meta property="og:description" content="B2B marketing and creative agency. #GoDareDo" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://oxfordandbond.com" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Oxford & Bond" />
+  <meta name="twitter:description" content="B2B marketing and creative agency. #GoDareDo" />
+  <link rel="canonical" href="https://oxfordandbond.com" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --black: #0a182b;
+      --off-white: #ffffff;
+      --gold: #FFD900;
+      --gold-dim: rgba(255,217,0,0.15);
+      --mid: #7a90aa;
+      --border: rgba(255,217,0,0.15);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--black);
+      color: var(--off-white);
+      font-family: 'Inter', sans-serif;
+      font-weight: 300;
+      font-size: 16px;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* NAV */
+    nav {
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 32px 60px;
+    }
+
+    .nav-logo {
+      display: inline-block;
+      text-decoration: none;
+    }
+
+    .nav-logo img {
+      height: 56px;
+      width: auto;
+      display: block;
+    }
+
+    .nav-cta {
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: var(--gold);
+      text-decoration: none;
+      border-bottom: 1px solid var(--gold);
+      padding-bottom: 2px;
+      transition: opacity 0.2s;
+    }
+
+    .nav-cta:hover { opacity: 0.7; }
+
+    /* HERO */
+    .hero {
+      min-height: 110vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      padding: 160px 60px 80px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .hero-eyebrow {
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 32px;
+    }
+
+    .hero h1 {
+      font-family: 'Inter', sans-serif;
+      font-size: clamp(2.6rem, 5.5vw, 5.5rem);
+      font-weight: 700;
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      max-width: 900px;
+      margin-bottom: 40px;
+    }
+
+    .hero-sub {
+      font-size: 1rem;
+      font-weight: 300;
+      color: rgba(122, 144, 170, 0.6);
+      max-width: 540px;
+      line-height: 1.8;
+    }
+
+    /* SECTIONS */
+    section {
+      padding: 120px 60px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-label {
+      font-size: 0.65rem;
+      font-weight: 500;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 64px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .section-label::after {
+      content: '';
+      display: block;
+      height: 1px;
+      width: 48px;
+      background: var(--gold);
+      opacity: 0.4;
+    }
+
+    /* SERVICES */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2px;
+    }
+
+    .service-card {
+      padding: 48px 40px;
+      border: 1px solid var(--border);
+      transition: border-color 0.2s;
+    }
+
+    .service-card:hover { border-color: var(--gold); }
+
+    .service-num {
+      font-size: 3rem;
+      font-weight: 700;
+      color: #FFD900;
+      line-height: 1;
+      margin-bottom: 24px;
+    }
+
+    .service-card h3 {
+      font-size: 1.4rem;
+      font-weight: 600;
+      margin-bottom: 20px;
+      color: var(--off-white);
+    }
+
+    .service-card ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .service-card ul li {
+      font-size: 0.82rem;
+      font-weight: 300;
+      color: var(--mid);
+      padding: 7px 0;
+      border-bottom: 1px solid rgba(255,255,255,0.04);
+      letter-spacing: 0.02em;
+    }
+
+    .service-card ul li:last-child { border-bottom: none; }
+
+    /* FOOTER */
+    footer {
+      padding: 60px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 32px;
+      align-items: flex-end;
+    }
+
+    .footer-logo {
+      display: inline-block;
+      text-decoration: none;
+    }
+
+    .footer-logo img {
+      height: 40px;
+      width: auto;
+      display: block;
+    }
+
+    .footer-copy {
+      font-size: 0.72rem;
+      font-weight: 300;
+      color: var(--mid);
+      letter-spacing: 0.05em;
+      width: 100%;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      justify-content: space-between;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 900px) {
+      nav { padding: 24px 28px; }
+      .nav-logo img { height: 40px; }
+      .hero { padding: 130px 28px 56px; }
+      section { padding: 80px 28px; }
+      footer { padding: 40px 28px; }
+      .services-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="/" class="nav-logo"><img src="./OXB-Oxford-and-Bond-Reverse.png" alt="Oxford & Bond" /></a>
+    <a href="mailto:tripper@oxandb.com" class="nav-cta">Get in touch</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <p class="hero-eyebrow">B2B Marketing &amp; Creative Agency</p>
+    <h1>Building a B2B brand is about strategy, creativity, and execution. <span style="color: var(--gold);">It's all here.</span></h1>
+    <p class="hero-sub">Oxford &amp; Bond helps ambitious B2B companies build brands worth remembering — through strategy, creative, and marketing that actually moves the needle.</p>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services">
+    <div class="section-label">What we do best</div>
+    <div class="services-grid">
+
+      <div class="service-card">
+        <div class="service-num">01</div>
+        <h3>Strategy</h3>
+        <ul>
+          <li>Brand positioning &amp; messaging</li>
+          <li>Go-to-market strategy</li>
+          <li>Customer persona development</li>
+          <li>Competitive analysis</li>
+          <li>Content strategy</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <div class="service-num">02</div>
+        <h3>Digital</h3>
+        <ul>
+          <li>Demand generation</li>
+          <li>Account-based marketing (ABM)</li>
+          <li>Paid media &amp; advertising</li>
+          <li>Website design &amp; development</li>
+          <li>Email &amp; marketing automation</li>
+        </ul>
+      </div>
+
+      <div class="service-card">
+        <div class="service-num">03</div>
+        <h3>Creative</h3>
+        <ul>
+          <li>Brand identity &amp; design systems</li>
+          <li>Campaign creative &amp; art direction</li>
+          <li>Thought leadership &amp; content</li>
+          <li>Copywriting &amp; UX writing</li>
+          <li>Video &amp; motion</li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <a href="/" class="footer-logo"><img src="./OXB-Oxford-and-Bond-Reverse.png" alt="Oxford & Bond" /></a>
+    <div class="footer-copy">
+      <span>© Oxford &amp; Bond. All rights reserved.</span>
+      <span>hello@oxfordandbond.com</span>
+    </div>
+  </footer>
+
+</body>
+</html>
